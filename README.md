@@ -1,42 +1,40 @@
-<img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=lucas-cirilo">
-</br>
+# Lucas Cirilo dos Santos
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=4DB8F3&lines=Welcome+to+my+profile+👋!;I'm+Lucas+💻!;Nice+to+meet+you+​🙃​!)](https://git.io/typing-svg)
+**Gestão Financeira | Investimentos | Business Intelligence**
 
----
+Graduado em Gestão Financeira pela Unifatecie, atualmente cursando MBA Executivo em Gestão de Investimentos e MBA em Business Intelligence pela FACPRISMA. Meus interesses acadêmicos concentram-se na aplicação de métodos quantitativos e análise de dados às finanças, à tomada de decisão econômica e à sustentabilidade.
 
+## Formação acadêmica
 
-<h2> ⚡ Github status </h2>
+| Curso | Instituição | Situação |
+| --- | --- | --- |
+| CST em Gestão Financeira | Unifatecie | Concluído |
+| MBA Executivo em Gestão de Investimentos | FACPRISMA | Em andamento |
+| MBA em Business Intelligence | FACPRISMA | Em andamento |
 
-<div align="center">
-<a href="https://github.com/lucas-cirilo">
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=lucas-cirilo&show_icons=true&&theme=radical&count_private=true&hide_border=true"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucas-cirilo&layout=compact&langs_count=7&theme=radical&hide_border=true"/>
-</div>
+## Interesses acadêmicos
 
+- Finanças quantitativas e econometria financeira
+- Análise de investimentos, carteiras e riscos
+- Business Intelligence e análise de dados financeiros
+- Finanças comportamentais e tomada de decisão
+- Sustentabilidade e finanças responsáveis
 
-<hr>
-<h2> 🚀 Skills nd IDEs </h2>
+## Projetos técnicos
 
-<div style="display: inline_block"><br>
-<b href="https://github.com/lucas-cirilo"> 
-  
-<img height=auto width=auto src="https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white"/>
-<img height=auto width=auto src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-<img height=auto width=auto src="https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white"/>
-<img height=auto width=auto src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kali-linux&logoColor=white&round_badge"/>
-<img height=auto src="https://img.shields.io/badge/Colab-F9AB00?style=for-the-badge&logo=googlecolab&color=525252&width=auto" />
-<img height=auto src="https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white&width=auto" />
-<img height=auto src="https://img.shields.io/badge/pycharm-143?style=for-the-badge&logo=pycharm&logoColor=black&color=black&labelColor=green&width=auto" />
-<img height=auto src="https://img.shields.io/badge/Rider-000000.svg?style=for-the-badge&logo=Rider&logoColor=white&color=black&labelColor=crimson&width=auto" />
-<img height=auto src="https://img.shields.io/badge/LaTeX-008080.svg?style=for-the-badge&logo=LaTeX&width=auto" />
-</div>
-<hr>
+- [Análise de Crédito](https://github.com/lucas-cirilo/Analise-Credito): repositório relacionado à análise de crédito.
+- [ABNT LaTeX](https://github.com/lucas-cirilo/abnt2025-latex): projeto de ferramentas LaTeX voltadas à elaboração de trabalhos acadêmicos.
 
-<h2> Personal Info </h2>
-<p> 🌱 I'm currently learning <b> Full stack development </b>. </p> 
-<p> 🤔 My hobbies are <b>Studing languages, gym, running, swim and visit different places</b>. </p>
-<p> 💼 Nowadays working as <b>Nursing Technician</b>. </p>
-<p> 💬 If you have any questions, <b>just let me know </b>. </p>
-<p> 📧 This is my email: <b>mr.lucascirilo@gmail.com </b> </p>
+## Perfis acadêmicos | Academic profiles
 
+[Currículo Lattes](https://busca-cv-lattes.cnpq.br/curriculo/3746980921575237) · [ORCID: 0000-0002-7268-980X](https://orcid.org/0000-0002-7268-980X) · [Google Scholar](https://scholar.google.com.br/citations?user=DpYjIRcAAAAJ&hl=pt-BR) · [ResearchGate](https://www.researchgate.net/profile/Lucas-Cirilo-Dos-Santos-2)
+
+## About
+
+Lucas Cirilo dos Santos holds a higher education degree in Financial Management from Unifatecie and is currently pursuing postgraduate MBA programs in Investment Management and Business Intelligence at FACPRISMA, Brazil.
+
+His academic interests include quantitative finance, financial econometrics, investment and portfolio analysis, behavioral finance, business intelligence, and sustainable finance. He is interested in developing reproducible quantitative studies and applying data analysis to financial and economic decision-making.
+
+## Research interests
+
+Quantitative Finance · Financial Econometrics · Investment Management · Behavioral Finance · Business Intelligence · Sustainable Finance
