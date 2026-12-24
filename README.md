@@ -30,6 +30,9 @@ Atualmente curso Ciências Contábeis e MBAs em Gestão de Investimentos e Busin
 
 ## Projetos em destaque
 
+**[MQRFE — Resiliência financeira sob estresse](https://lucas-cirilo.github.io/pesquisa/mqrfe/)**  
+Pesquisa independente em desenvolvimento: protótipo de teste reverso de estresse de caixa, dados CVM de 8 companhias e 40 observações empresa-ano (2021–2025), protocolo e código reproduzíveis. A validação empírica ainda está pendente.
+
 **[FP&A Lab — Projeção de fluxo de caixa](https://lucas-cirilo.github.io/projetos/fpa-lab/)**  
 Planejamento financeiro com dados históricos da WEG, três cenários ilustrativos, premissas editáveis, análise de sensibilidade, CAPEX e fluxo de caixa livre. [Versão em inglês](https://lucas-cirilo.github.io/en/projects/fpa-lab/).
 
