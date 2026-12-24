@@ -30,6 +30,9 @@ Atualmente curso Ciências Contábeis e MBAs em Gestão de Investimentos e Busin
 
 ## Projetos em destaque
 
+**[FP&A Lab — Projeção de fluxo de caixa](https://lucas-cirilo.github.io/projetos/fpa-lab/)**  
+Planejamento financeiro com dados históricos da WEG, três cenários ilustrativos, premissas editáveis, análise de sensibilidade, CAPEX e fluxo de caixa livre. [Versão em inglês](https://lucas-cirilo.github.io/en/projects/fpa-lab/).
+
 **[WEG — Dashboard financeiro empresarial](https://lucas-cirilo.github.io/projetos/dashboard-financeiro/)**  
 Análise interativa de receita, rentabilidade, geração de caixa e liquidez da companhia, utilizando dados públicos de 2021 a 2025.
 
